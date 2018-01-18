@@ -1,0 +1,5 @@
+- Install [Git LFS](https://git-lfs.github.com/)
+- Pick the files you want to use for lfs. 
+    - For example: `git lfs "*.png" `
+- Make sure you track `.gitattributes`
+    - `git add .gitattributes`
