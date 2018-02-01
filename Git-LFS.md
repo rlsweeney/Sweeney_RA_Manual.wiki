@@ -1,5 +1,7 @@
 - Install [Git LFS](https://git-lfs.github.com/)
+    - [I think this gets installed as part of SmartGit]
+    - can check that it's installed by `git lfs install`
 - Pick the files you want to use for lfs. 
-    - For example: `git lfs "*.png" `
+    - For example: `git lfs track "*.png" `
 - Make sure you track `.gitattributes`
     - `git add .gitattributes`
