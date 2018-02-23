@@ -1,4 +1,4 @@
-[Home](https://github.com/rlsweeney/lab/wiki)
+[Home](https://github.com/rlsweeney/lab/wiki)  
 Organization  
 - [[File organization | File-organization]]
 Git
