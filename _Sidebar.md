@@ -1,5 +1,7 @@
+[Home](https://github.com/rlsweeney/lab/wiki)
+Organization  
+- [[File organization | File-organization]]
 Git
 - [[Getting started| Getting-started-in-Git]]
 - [[Workflow | Using-branches]]
-Organization
-- [[File organization | File-organization]]
+- [[Tips and tricks | Git-tips-and-tricks]]
