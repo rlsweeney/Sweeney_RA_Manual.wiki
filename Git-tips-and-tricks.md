@@ -39,3 +39,7 @@ In this case, what you want to do is save the files you do want to keep, reset h
 
 2. Reset to the one you want (probably 1)
 `git reset HEAD@{1} --hard`
+
+## Completely kill repository history
+- delete all commit history
+	- [this](https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github) worked perfectly in gitbash
