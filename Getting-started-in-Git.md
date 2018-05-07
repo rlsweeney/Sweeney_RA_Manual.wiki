@@ -29,3 +29,14 @@ Steps:
 
 6. Once you have changes you want to keep, submit a pull request
     - for pull requests, its important to make the commit messages very descriptive and clear
+
+## Install Git Large File Storage
+Git does not do well with large files/ large non-binary files. 
+[GitHub will not even track files > 100 MB]
+
+- Install [Git LFS](https://git-lfs.github.com/)
+    - can check that it's installed by `git lfs install`
+- Pick the files you want to use for lfs. 
+    - For example: `git lfs track "*.png" `
+- Make sure you track `.gitattributes`
+    - `git add .gitattributes`
