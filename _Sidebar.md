@@ -3,6 +3,6 @@
     - [[Getting started| Getting-started-in-Git]]
     - [[Git tips and tricks | Git-tips-and-tricks]]
 - Project management
-- [[Workflow | Project-workflow]]  
-- [[File organization | File-organization]]  
+    - [[Workflow | Project-workflow]]  
+    - [[File organization | File-organization]]  
 
