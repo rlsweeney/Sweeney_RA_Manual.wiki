@@ -37,3 +37,11 @@ Make sure you've cloned the version you want to work in and checked it out local
 4. Push the changes back to GitHub. 
 - If you want to pick up this work on another machine or share with the team, make sure you push your changes back to the remote branch you're working.
 
+## Setting up dropbox link
+- We need to tell code in GH where our respective dropbox folders are
+- See the README.md page for repo - specific instructions. 
+As an example: 
+    - create a "setup.R" file in your local copy of the repository telling R where this folder lives on your computer.
+    - save this in the main `code` folder, change the path, and resave it as setup.R
+    - it is important that you do not sync this folder with GH!
+    - can do this by adding "setup.R" to the .gitignore file
