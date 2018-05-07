@@ -7,7 +7,7 @@
     - I have been using [SmartGit](http://www.syntevo.com/smartgit/) (free for academics) and like it so far. 
 
 ## Install Git Large File Storage
-Git does not do well with large files/ large non-binary files. 
+Git does not do well with large files/ large binary files. 
 [GitHub will not even track files > 100 MB]
 
 - Install [Git LFS](https://git-lfs.github.com/)
