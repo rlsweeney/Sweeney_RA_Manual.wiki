@@ -3,6 +3,7 @@
 - When we make changes, we want to create a separate branch to work in before integrating the changes into master. 
 - Branches should be "issue" focused
     - However, you can also make branches to play around with some files (for example I might have a branch called `rs_scratch`)
+    - It's easiest to just create the branch on GH first then clone 
 - Once you're happy with the changes, submit a pull request. 
     - Be sure to clearly document the changes. 
     - I will review them, resolve differences, and integrate into `master`.
