@@ -5,6 +5,8 @@
     - People typically interact with Git and GitHub from the command line (or Git Bash)
     - If you prefer to work with a gui, you can install [GitHub desktop](https://desktop.github.com/). 
     - I have been using [SmartGit](http://www.syntevo.com/smartgit/) (free for academics) and like it so far. 
+    - ** Note: Whichever you choose, be sure to [install git standalone](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)  first.** This will make switching easier later.
+
 
 ## Install Git Large File Storage
 Git does not do well with large files/ large binary files. 
