@@ -1,6 +1,7 @@
 If you get stuck, check [this](http://ohshitgit.com/) out. 
 
-## Merging changes from master in to a branch
+## Merging changes
+### From master in to a branch
 Say you are working on the branch `rich`, which you created from master a while ago. In the meantime, someone else made changes to other files in the `master' branch. You'd like to get those changes, but aren't ready to submit a pull request yet. 
 
 This is one of those things that is easiest to do from the command line.  
@@ -14,6 +15,53 @@ This is one of those things that is easiest to do from the command line.
 `git merge master`   
 
 Note that this change only takes place locally, so need to `git push origin` to sync to GitHub. 
+
+### From one branch into another
+Sometimes two people are working on the same "issue" in separate branches. For example, at I am working on a branch 'issue52-DiD'. I notice a problem with one part of this code, and ask Sunny to look into it in a parallel branch, created from this issue called 'issue52-DiD-Sunny'. She updates the code and pushes to GH. Now I want to get the changes into the original branch. 
+- First checkout Sunny's branch and make sure it's up to date locally. 
+    - `git checkout issue52-DiD_sunny`
+    - `git pull origin`
+- Go back to branch you want to update and make sure its up to date with the remote
+    - `git checkout issue52-DiD`
+    - `git pull origin`
+- Now merge the two with `git merge issue-DiD_sunny'
+- If there are conflicts, you'll need to resolve them. 
+- After that, you need to remember to `git add` any changed files. Then `git push origin` to update the remote. 
+
+### Resolving merge conflicts
+[These instructions](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/) are pretty good. 
+Some additional notes in case parts are unclear. 
+
+
+- There will likely be merge conflicts. For example, I got the message: 
+```
+git merge issue52-DiD_sunny
+Removing code/data_cleaning/appalachia/survival_rate.R
+Removing code/data_cleaning/appalachia/diff_in_diff.R
+Removing code/data_cleaning/appalachia/comp_pa_download.py
+Auto-merging code/analysis/utils_grid_level_DiD.R
+CONFLICT (content): Merge conflict in code/analysis/utils_grid_level_DiD.R
+Automatic merge failed; fix conflicts and then commit the result.`
+```
+- This is tell me that the file utils_grid_level_DiD.R is different across the two branches, and Git can't figure out how to merge them. 
+- Resolving conflicts is not particularly clearly described (it can't be complicated). But in most cases, all you need to do is open the file in a text editor in question and look for markers Git made to the file. 
+- In this example, when I open up the file I see: 
+```
+<<<<<<< HEAD
+    select(API, Gas, Oil, ProdYear) %>%
+    mutate(BOE = Oil + Gas / mcf_to_boe)
+  
+||||||| merged common ancestors
+    select(API, Gas, Oil, ProdYear) %>%
+    mutate(BOE = Oil + Gas / mcf_to_boe)
+
+=======
+    select(API, Gas, Oil, ProdYear) 
+
+>>>>>>> issue52-DiD_sunny
+```
+- If I just want to keep Sunny's changes, I delete everything except the line `select(API, Gas, Oil, ProdYear) `. 
+- Now if I type `git status`, there are no conflicts. 
 
 ## Creating a pull request
 After you've committed and pushed changes to your branch, we will often eventually want to incorporate these changes into the master branch. 
