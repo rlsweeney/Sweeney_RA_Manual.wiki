@@ -26,7 +26,10 @@ Sometimes two people are working on the same "issue" in separate branches. For e
     - `git pull origin`
 - Now merge the two with `git merge issue-DiD_sunny'
 - If there are conflicts, you'll need to resolve them. 
-- After that, you need to remember to `git add` any changed files. Then `git push origin` to update the remote. 
+- After that, you need to remember to 
+    - `git add` any changed files
+    - commit with a message `$ git commit -m "bringing in minor change from sunny"`
+    - `git push origin` to update the remote when ready
 
 ### Resolving merge conflicts
 [These instructions](https://help.github.com/articles/resolving-a-merge-conflict-using-the-command-line/) are pretty good. [This Stack post](https://stackoverflow.com/questions/161813/how-to-resolve-merge-conflicts-in-git/7589612#7589612) is probably the best description I've seen.
