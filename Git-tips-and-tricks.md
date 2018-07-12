@@ -94,3 +94,11 @@ In this case, what you want to do is save the files you do want to keep, reset h
 ## Completely kill repository history
 - delete all commit history
 	- [this](https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github) worked perfectly in gitbash
+
+
+## Kill repository history
+
+## Copy (some) files from one repo to another
+- This is useful if you have a private repo with lots of files (maybe some you can't share). But want to share other files, ie when submitting a paper. 
+
+See [this Gist](https://gist.github.com/rlsweeney/fab790bb56878f5aac398efcceecd5fc).
