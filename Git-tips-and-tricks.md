@@ -1,5 +1,12 @@
 If you get stuck, check [this](http://ohshitgit.com/) out. 
 
+## Basic command line commands 
+#### Checkout remote branch
+```
+git fetch
+git checkout <branch name>
+```
+
 ## Merging changes
 ### From master in to a branch
 Say you are working on the branch `rich`, which you created from master a while ago. In the meantime, someone else made changes to other files in the `master' branch. You'd like to get those changes, but aren't ready to submit a pull request yet. 
