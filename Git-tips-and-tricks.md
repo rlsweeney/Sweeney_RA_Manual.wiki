@@ -6,6 +6,8 @@ If you get stuck, check [this](http://ohshitgit.com/) out.
 git fetch
 git checkout <branch name>
 ```
+#### Discard all local changes made to a branch
+`git reset --hard HEAD^`
 
 ## Merging changes
 ### From master in to a branch
