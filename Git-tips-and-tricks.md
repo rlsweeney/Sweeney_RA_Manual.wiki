@@ -7,10 +7,10 @@ git fetch
 git checkout <branch name>
 ```
 #### Create new local branch and push to remote
-First check the new branch out
-`git checkout -b <branch>`
-Edit files, add and commit. Then push with the -u (short for --set-upstream) option:
-`git push -u origin <branch>`
+First check the new branch out    
+`git checkout -b <branch>`    
+Edit files, add and commit. Then push with the -u (short for --set-upstream) option:    
+`git push -u origin <branch>`    
 [From [Slack](https://stackoverflow.com/questions/2765421/how-do-i-push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too)]
 
 #### Discard all local changes made to a branch
