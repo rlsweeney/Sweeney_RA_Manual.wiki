@@ -63,7 +63,7 @@ CONFLICT (content): Merge conflict in code/analysis/utils_grid_level_DiD.R
 Automatic merge failed; fix conflicts and then commit the result.`
 ```
 - This is tell me that the file utils_grid_level_DiD.R is different across the two branches, and Git can't figure out how to merge them. 
-- Resolving conflicts is not particularly clearly described (it can't be complicated). But in most cases, all you need to do is open the file in a text editor in question and look for markers Git made to the file. 
+- Resolving conflicts is not particularly clearly described (it can be complicated). But in most cases, all you need to do is open the file in a text editor in question and look for markers Git made to the file. 
 - In this example, when I open up the file I see: 
 ```
 <<<<<<< HEAD
