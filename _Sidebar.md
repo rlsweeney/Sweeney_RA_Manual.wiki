@@ -6,3 +6,7 @@
     - [[Workflow | Project-workflow]]  
     - [[File organization | File-organization]]  
 
+Software
+- Matlab
+    - [[Jupyter | Jupyter-MATLAB]]  
+
