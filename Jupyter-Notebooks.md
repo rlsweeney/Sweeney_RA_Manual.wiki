@@ -1,3 +1,4 @@
+# Matlab
 You can call MATLAB from within Jupyter notebooks. Can then embed markdown / latex along side collapsible MATLAB code in a single document. 
 
 ## Setup
@@ -26,7 +27,14 @@ To check install, type: `jupyter kernelspec list`
 - Within this new notebook, and code chunks you submit will be interpreted by MATLAB. 
 
 
-## Tips and Tricks 
+# R 
+Installing an R kernel is easy (after you've setup Anaconda)
+```
+install.packages('IRkernel')
+library(IRkernel)
+IRkernel::installspec()
+```
+# Tips and Tricks 
 
 ### Suppress some cells from processed Jupyter output.    
 I use this to have a single document for problem sets that can produce both question and answer pdfs. 
