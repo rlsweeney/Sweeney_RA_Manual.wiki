@@ -111,6 +111,12 @@ In this case, what you want to do is save the files you do want to keep, reset h
 - delete all commit history
 	- [this](https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github) worked perfectly in gitbash
 
+## Remove local branches 
+See [this stack post](https://stackoverflow.com/a/49047017/3273214). The following worked for me, in powershell terminal. 
+```
+git checkout master; git remote update origin --prune; git branch -vv | Select-String -Pattern ": gone]" | % { $_.toString().Trim().Split(" ")[0]} | % {git branch -d $_}
+```
+The most important thing is to make sure you're on master first. Also, may want to type `git branch -vv` and see what's gonna be deleted (everything with the word "gone" in it), just to make sure you don't want anything. 
 
 ## Kill repository history
 See [this Gist](https://gist.github.com/rlsweeney/1230d1dd1f6c65a6f469db55545918f1). Drawn from discussion in [this Stack thread](https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github)
