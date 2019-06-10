@@ -2,12 +2,13 @@
 1. [Create an account](https://github.com/) on GitHub
 
 2. [Install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer. 
-    - People typically interact with Git and GitHub from the command line (or Git Bash)
-    - If you prefer to work with a gui, you can install [GitHub desktop](https://desktop.github.com/). 
-        - I used to use [SmartGit](http://www.syntevo.com/smartgit/) (free for academics) which I liked. 
+
+### Pick how you want to interact with Git/ GitHub
+- People typically interact with Git and GitHub from the command line (or Git Bash). If you are comfortable with the command line, this is the easiest. 
+- If you prefer to work with a gui, you can install [GitHub desktop](https://desktop.github.com/). Detailed instructions on using GitHub desktop [here](https://github.com/rlsweeney/Sweeney_RA_Manual/wiki/GitHub-Desktop)
+    - I used to use [SmartGit](http://www.syntevo.com/smartgit/) (free for academics) which I liked. 
     - I currently mainly use [VS Code](https://code.visualstudio.com/) (for editing and working in repos generally). It has a built in Git tab which allows you to easily see file changes, commit, etc. 
     - **Note: Whichever you choose, be sure to [install git standalone](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)  first.** This will make switching easier later.
-
 
 ## Install Git Large File Storage
 Git does not do well with large files/ large binary files. 
