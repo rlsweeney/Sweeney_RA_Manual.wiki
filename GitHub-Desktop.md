@@ -8,7 +8,7 @@
     - I put all my Git repositories in `D:\GitDir`. 
     - You can put them anywhere you want, **EXCEPT DROPBOX**
 
-[[https://github.com/rlsweeney/Sweeney_RA_Manual/images/master.PNG]]
+[[https://github.com/rlsweeney/Sweeney_RA_Manual/assets/images/master.PNG]]
 
 You will now be looking at the repository as you cloned it. The most important thing to note is that you never want to do any work directly on the "master" branch. 
 
