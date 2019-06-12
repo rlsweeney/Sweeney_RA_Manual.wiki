@@ -8,4 +8,4 @@
 - Software
     - [[Jupyter Notebooks | Jupyter-Notebooks]]
         - Matlab / R
-
+    - [[Latex | Latex]]
