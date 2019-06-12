@@ -1,6 +1,7 @@
 [Home](https://github.com/rlsweeney/lab/wiki)  
 - Git    
     - [[Getting started| Getting-started-in-Git]]
+        - [[GitHub-Desktop | GitHub-Desktop]]
     - [[Git tips and tricks | Git-tips-and-tricks]]
 - Project management
     - [[Workflow | Project-workflow]]  
