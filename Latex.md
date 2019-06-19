@@ -34,3 +34,6 @@ Test MWE
 Hello World
 \end{document}
 ```
+
+**Update**: Newer (?) MiKTeX install have replaced the Settings app with Miktex Console. 
+Instructions for how to add a texmf root and refresh the name database are [here](https://miktex.org/howto/miktex-console).
