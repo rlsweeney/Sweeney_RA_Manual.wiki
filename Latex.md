@@ -12,15 +12,19 @@ Download the font files.
 - copied directories from `lato.zip` directly into this new directory (not the readme's)
 
 - open up cmd terminal (needed admin privileges)
-
+```
 initexmf --admin --edit-config-file updmap
+```
 then add the line to the file that pops up:
 
- Map lado.map
+```
+Map lado.map
+```
 and save. Afterwards, run
-
- initexmf -u
- initexmf --mkmaps
+```
+initexmf -u  
+initexmf --mkmaps
+```
 
 Finally ran refresh FNDB again
 
