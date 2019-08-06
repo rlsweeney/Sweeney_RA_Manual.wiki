@@ -127,3 +127,13 @@ See [this Gist](https://gist.github.com/rlsweeney/1230d1dd1f6c65a6f469db55545918
 
 See [this Gist](https://gist.github.com/rlsweeney/fab790bb56878f5aac398efcceecd5fc).
 Note: You may want to kill the repo histroy after (see above).
+
+
+### Reverting to a previous commit 
+- Find the commit you want to revert to on GitHub 
+    - copy the commit number 
+- Locally, check out that commit 
+    - ` git checkout <commit#> `
+- Save as a new branch 
+    - ` git checkout -b reverted_branch_name `
+- Push to GitHub, and pull back into master 
