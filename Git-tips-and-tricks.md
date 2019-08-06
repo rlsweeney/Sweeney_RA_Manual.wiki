@@ -129,7 +129,7 @@ See [this Gist](https://gist.github.com/rlsweeney/fab790bb56878f5aac398efcceecd5
 Note: You may want to kill the repo histroy after (see above).
 
 
-### Reverting to a previous commit 
+## Reverting to a previous commit 
 - Find the commit you want to revert to on GitHub 
     - copy the commit number 
 - Locally, check out that commit 
