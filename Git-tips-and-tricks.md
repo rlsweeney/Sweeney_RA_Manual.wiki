@@ -137,3 +137,7 @@ Note: You may want to kill the repo histroy after (see above).
 - Save as a new branch 
     - ` git checkout -b reverted_branch_name `
 - Push to GitHub, and pull back into master 
+
+Note that if you want to simply undo a recent commit, you can use [git revert](file:///C:/Program%20Files/Git/mingw64/share/doc/git-doc/git-revert.html)
+
+Example: `git revert --no-edit 96678387e4d8f794ac8350882b85c88a4a90dad7`, where the number is the commit you want to undo. Can then push to origin master
