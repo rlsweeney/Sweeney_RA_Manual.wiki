@@ -141,3 +141,17 @@ Note: You may want to kill the repo histroy after (see above).
 Note that if you want to simply undo a recent commit, you can use [git revert](file:///C:/Program%20Files/Git/mingw64/share/doc/git-doc/git-revert.html)
 
 Example: `git revert --no-edit 96678387e4d8f794ac8350882b85c88a4a90dad7`, where the number is the commit you want to undo. Can then push to origin master
+
+## Git LFS Issues 
+### Someone committed a file without Git LFS installed
+In most repos, we'll have Git LFS setup to track all files of a particular type, like `.pdf` or `.png`. If someone generates one of these file types locally without LFS installed, this may cause problems later when they are merged into master. 
+
+When someone else (likely with LFS installed) goes to checkout master, there will be an error saying something like "Encountered 1 file(s) that should have been pointers". This error is really annoying, because, in some cases, Git will not let you move on without fixing the file (ie you can't stash or checkout another branch without fixing the pointer). 
+
+I am not totally sure if this works in every situation, but for the following steps worked: 
+1. `git lfs uninstall` 
+2. `git reset --hard` 
+3. `git lfs install && git lfs pull`
+
+This apparently doesn't always work. More options people have tried are discussed [here](https://github.com/git-lfs/git-lfs/issues/1939). 
+
