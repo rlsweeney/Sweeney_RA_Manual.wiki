@@ -1,0 +1,2 @@
+## Text editing
+I currently use Notepad++ for small text documents. [Markdown++](https://github.com/Edditoria/markdown-plus-plus) is an easy to install plugin that provided syntax highlighting for `.md` documents. 
