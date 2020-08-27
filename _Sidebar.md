@@ -11,3 +11,4 @@
         - Matlab / R
     - [[Latex | Latex]]
     - [[Stata | Stata]]
+    - [[Other | Other-software]]
